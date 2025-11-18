@@ -1,0 +1,21 @@
+name: weather_app_plus
+description: Upgraded Weather app with geolocation, 5-day forecast, icons, unit toggle (persistent).
+publish_to: "none"
+version: 2.0.0+1
+
+environment:
+  sdk: ">=2.17.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  http: ^1.2.1
+  geolocator: ^10.1.0
+  shared_preferences: ^2.2.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
